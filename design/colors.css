@@ -1,0 +1,43 @@
+:root {
+  --color-page: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-surface-secondary: #F7F9F8;
+  --color-control-surface: #FFFFFF;
+  --color-text-primary: #172B29;
+  --color-text-secondary: #657572;
+  --color-text-muted: #81908B;
+  --color-primary: #00605A;
+  --color-on-primary: #FFFFFF;
+  --color-accent-soft: #EAF5F2;
+  --color-border: #DCE7E3;
+  --color-divider: #E8EEEB;
+  --color-link: #00605A;
+  --color-dock-capsule: #FFFFFF;
+  --color-dock-inactive-icon: #657572;
+  --color-dock-active-bg: #EAF5F2;
+  --color-dock-active-icon: #00605A;
+  --color-dock-plus-bg: #00605A;
+  --color-dock-plus-icon: #FFFFFF;
+}
+
+[data-theme="dark"] {
+  --color-page: #111615;
+  --color-surface: #171E1D;
+  --color-surface-secondary: #1D2624;
+  --color-control-surface: #202B28;
+  --color-text-primary: #E6ECEA;
+  --color-text-secondary: #A9B6B2;
+  --color-text-muted: #8E9E99;
+  --color-primary: #6F938C;
+  --color-on-primary: #111615;
+  --color-accent-soft: #263532;
+  --color-border: #2A3532;
+  --color-divider: #2A3532;
+  --color-link: #A9C7C0;
+  --color-dock-capsule: #1D2624;
+  --color-dock-inactive-icon: #A9B6B2;
+  --color-dock-active-bg: #263532;
+  --color-dock-active-icon: #A9C7C0;
+  --color-dock-plus-bg: #6F938C;
+  --color-dock-plus-icon: #111615;
+}
